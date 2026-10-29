@@ -27,10 +27,11 @@ Cross-platform playlist migration has historically relied on third-party SaaS to
 3. **Quota & Rate-Limiting Bottlenecks:** The Google YouTube Data API enforces a strict free-tier ceiling of **10,000 units/day** (where playlist item insertions cost 50 units each), requiring aggressive quota minimization and resumable, idempotent execution.
 
 ### The Solution Architecture
-This repository implements a production-grade, zero-cost, one-way playlist synchronization engine:
-* **Decoupled Client-Side Ingestion:** Ingests standardized, schema-normalized Spotify CSV exports generated client-side (via open-source utilities like [Exportify](https://exportify.net)), eliminating Spotify API dependencies entirely.
+This repository implements a production-grade, zero-cost, two-way (bidirectional) playlist synchronization engine:
+* **Decoupled Client-Side Ingestion (Spotify → YT Music):** Ingests standardized, schema-normalized Spotify CSV exports generated client-side (via open-source utilities like [Exportify](https://exportify.net)), eliminating Spotify API dependencies entirely.
 * **Smart Track Matching Engine:** Employs multi-variable heuristic scoring with Levenshtein-based string similarity, version keyword penalties, duration tolerance filters (±15s), and album confidence weighting to eliminate false-positive matches.
 * **YouTube Data API v3 Integration:** Direct integration via RFC 8628 OAuth 2.0 Device Authorization Grant for headless, zero-redirect user authentication.
+* **Reverse Synchronization (YT Music → Spotify):** Inverted noise-cleaning preprocessor supporting both direct Spotify Web API playlist creation and zero-auth universal CSV / instant desktop clipboard paste (`Ctrl+V`).
 * **Cross-Run Deduplication:** State-aware playlist synchronization that queries existing remote playlist contents prior to mutation, guaranteeing mathematical idempotency across runs.
 
 ```
