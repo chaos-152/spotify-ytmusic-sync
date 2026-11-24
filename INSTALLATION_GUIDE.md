@@ -19,7 +19,7 @@
 
 ## 🎯 What This Tool Does
 
-* **Spotify → YouTube Music:** Takes any Spotify playlist and recreates it in your YouTube Music library, matching songs with 99%+ accuracy (avoiding live versions, karaoke, or remix knockoffs).
+* **Spotify → YouTube Music:** Takes any Spotify playlist and recreates it in your YouTube Music library, matching songs with ~97% average accuracy (avoiding live versions, karaoke, or remix knockoffs).
 * **YouTube Music → Spotify:** Takes any YouTube Music playlist, finds the exact matching tracks on Spotify, and gives you a file ready for 1-click import into Spotify.
 * **100% Free:** No monthly fees, no subscription walls, and no track limits.
 

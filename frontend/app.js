@@ -1748,7 +1748,7 @@ function openManualModal() {
         <div style="background:#161616; border:1px solid #333; border-radius:8px; padding:1rem; margin:1rem 0;">
           <strong style="color:#fff;">Choose Your Direction:</strong>
           <ul style="margin:0.5rem 0 0 0; padding-left:1.2rem; color:#bbb;">
-            <li><span style="color:#ff0033; font-weight:600;">▶ Move to YT Music:</span> Transfer exported Spotify playlists into your YouTube Music library with 99%+ audio matching.</li>
+            <li><span style="color:#ff0033; font-weight:600;">▶ Move to YT Music:</span> Transfer exported Spotify playlists into your YouTube Music library with ~97% average audio matching.</li>
             <li><span style="color:#1ed760; font-weight:600;">🟢 Move to Spotify:</span> Paste any YouTube Music playlist link and sync it directly into your Spotify account or download a 1-click import CSV.</li>
           </ul>
         </div>
